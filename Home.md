@@ -1,1 +1,1 @@
-Welcome to the zerogunbot wiki!
+# Welcome to the zerogunbot wiki!
